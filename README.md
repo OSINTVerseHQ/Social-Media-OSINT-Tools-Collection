@@ -895,6 +895,10 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [GraphIn](https://osintverse.com/graphin)
    - Description: Browser-based link analysis. Map how accounts, emails, phone numbers and domains connect, and share the case map read-only.
 
+4. **NoSub**
+   - Link: [NoSub](https://nosubapp.com/)
+   - Description: Free, no-signup browser player for watching available Twitch and Kick VODs and clips (including available subscriber-only VODs) with synced replay chat, plus a VOD availability checker (`/vod-checker`) and HLS M3U8 manifest inspector (`/m3u8-inspector`).
+
 ## Further reading and resources
 
 - [Awesome OSINT](https://github.com/jivoi/awesome-osint) – a broader curated list covering every OSINT discipline.
