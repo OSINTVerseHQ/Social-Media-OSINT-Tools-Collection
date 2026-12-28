@@ -103,6 +103,10 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [SearchIn](https://osintverse.com/searchin)
    - Description: Web-based search across breach, people, social and domain data providers from one email, username or phone number, with results kept in a case. Paid per lookup; useful when you need provider data that free tools don't reach.
 
+10. **Social Fetch**
+   - Link: [Social Fetch](https://www.socialfetch.dev)
+   - Description: Look up public profiles, posts, comments and video transcripts across TikTok, Instagram, YouTube, X, Reddit, LinkedIn and other platforms through one API or MCP server. 100 free credits, then paid.
+
 ## Facebook
 
 1. **Facebook Recover Lookup**
