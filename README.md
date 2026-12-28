@@ -368,6 +368,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [BirdHunt](https://birdhunt.huntintel.io/)
     - Description: Find posts around a location.
 
+19. **Deleted Tweets Finder**
+    - Link: [Deleted Tweets Finder](https://deletedtweetsfinder.com/)
+    - Description: Search archived and deleted public X (Twitter) posts across merged Wayback Machine hosts (`twitter.com`, `x.com`, `mobile.twitter.com`), verify live vs. deleted status, and decode 64-bit Snowflake UTC timestamps without an X login (companion MIT CLI: [x-snowflake-wayback-kit](https://github.com/liuyan-wjy/x-snowflake-wayback-kit)).
+
 ## Pinterest
 
 1. **DownAlbum**
