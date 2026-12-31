@@ -767,6 +767,12 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [TGStat RU](https://tgstat.ru)
     - Description: Analytics and search for Telegram channels and groups.
 
+17. **TGScope**
+    - Link: [TGScope](https://tgscope.io)
+    - Link: [Channel creation date checker](https://tgscope.io/tools/telegram-channel-creation-date)
+    - Link: [Channel network checker](https://tgscope.io/tools/telegram-channel-network)
+    - Description: Search engine and catalog of public Telegram channels by topic, language and size. Its tools estimate when a channel was created and show other channels that list the same ad contact.
+
 ## Discord
 
 1. **DiscordOSINT**
