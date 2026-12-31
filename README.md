@@ -376,6 +376,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [PeekVault](https://peekvault.com/)
     - Description: Search an account's public posts in the Internet Archive index, including deleted ones, preview the archived snapshots and export the results. Limited free daily use.
 
+20. **TwiFlux**
+    - Link: [TwiFlux](https://twiflux.com/)
+    - Description: Browser-based X utilities: video, image, tweet and thread downloaders, format converters and a search builder.
+
 ## Pinterest
 
 1. **DownAlbum**
