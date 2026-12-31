@@ -243,6 +243,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [InstaNavigation](https://instanavigation.com/)
     - Description: Anonymous Instagram story viewing.
 
+18. **StoryLurk Post Viewer**
+    - Link: [StoryLurk Post Viewer](https://storylurk.com/instagram-post-viewer/)
+    - Description: Browse photos and videos in public Instagram carousel posts by username without signing in.
+
 ## LinkedIn
 
 1. **RecruitEm**
