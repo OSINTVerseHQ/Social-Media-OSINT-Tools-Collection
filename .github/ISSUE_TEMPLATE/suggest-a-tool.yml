@@ -35,6 +35,11 @@ body:
         - YouTube
         - OnlyFans
         - TikTok
+        - Bluesky
+        - Mastodon and the Fediverse
+        - Twitch
+        - VK
+        - Steam
         - Other
     validations:
       required: true

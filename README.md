@@ -27,10 +27,15 @@ Maintained by the [OSINTverse](https://osintverse.com) team. Pull requests are w
 17. [YouTube](#youtube)
 18. [OnlyFans](#onlyfans)
 19. [TikTok](#tiktok)
-20. [Other](#other)
-21. [Further reading and resources](#further-reading-and-resources)
-22. [FAQ](#faq)
-23. [Contributions](#contributions)
+20. [Bluesky](#bluesky)
+21. [Mastodon and the Fediverse](#mastodon-and-the-fediverse)
+22. [Twitch](#twitch)
+23. [VK](#vk)
+24. [Steam](#steam)
+25. [Other](#other)
+26. [Further reading and resources](#further-reading-and-resources)
+27. [FAQ](#faq)
+28. [Contributions](#contributions)
 
 ## What is OSINT
 
@@ -1120,6 +1125,113 @@ Most social media investigations start from a username, email or phone number. T
 7. **Pyktok**
    - Link: [Pyktok](https://github.com/dfreelon/pyktok)
    - Description: Python module for collecting TikTok videos, metadata and comments, built for researchers.
+
+## Bluesky
+
+1. **Bluesky Search**
+   - Link: [Bluesky Search](https://bsky.app/search)
+   - Link: [Search operators guide](https://bsky.social/about/blog/05-31-2024-search)
+   - Description: Bluesky's own search, with operators such as from:, mentions:, domain:, lang:, since: and until:.
+
+2. **ClearSky**
+   - Link: [ClearSky](https://clearsky.app/)
+   - Description: See who an account has blocked, who blocks it, and the moderation lists it appears on.
+
+3. **internect.info**
+   - Link: [internect.info](https://internect.info/)
+   - Description: Find technical information about a Bluesky account from its handle or DID.
+
+4. **PDSls**
+   - Link: [PDSls](https://pdsls.dev/)
+   - Description: Browse the raw records in any account's AT Protocol repository, such as posts, likes, follows and blocks.
+
+5. **Skythread**
+   - Link: [Skythread](https://skythread.mackuba.eu/)
+   - Description: Read a whole Bluesky thread as a nested tree.
+
+6. **Firesky**
+   - Link: [Firesky](https://firesky.tv/)
+   - Description: Watch the live stream of all public Bluesky posts, with filters.
+
+7. **Bluesky Network Analyser**
+   - Link: [Bluesky Network Analyser](https://bsky-follow-finder.theo.io/)
+   - Description: Enter a handle to see the accounts most followed by the people it follows.
+
+## Mastodon and the Fediverse
+
+1. **Masto**
+   - Link: [Masto](https://github.com/C3n7ral051nt4g3ncy/Masto)
+   - Description: Find Mastodon users by username across instances and collect details about their profiles.
+
+2. **Instances.social**
+   - Link: [Instances.social](https://instances.social/)
+   - Description: Searchable list of Mastodon instances with user counts, uptime and rules.
+
+3. **Followgraph for Mastodon**
+   - Link: [Followgraph for Mastodon](https://followgraph.vercel.app/)
+   - Description: Enter a handle to list the accounts followed by the people it follows.
+
+4. **Tootfinder**
+   - Link: [Tootfinder](https://www.tootfinder.ch/)
+   - Description: Full-text search of public posts from Mastodon users who opted in.
+
+## Twitch
+
+1. **TwitchTracker**
+   - Link: [TwitchTracker](https://twitchtracker.com/)
+   - Description: Channel statistics and history: viewers, followers, streams and games.
+
+2. **SullyGnome**
+   - Link: [SullyGnome](https://sullygnome.com/)
+   - Description: Detailed Twitch channel and game statistics over selectable periods.
+
+3. **Streams Charts**
+   - Link: [Streams Charts](https://streamscharts.com/)
+   - Description: Streaming analytics across Twitch, YouTube Live, Kick and other platforms. Partly paid.
+
+4. **Chat Logs**
+   - Link: [Chat Logs](https://logs.ivr.fi/)
+   - Description: Search a user's chat messages in a channel, for channels the service logs.
+
+5. **TwitchDownloader**
+   - Link: [TwitchDownloader](https://github.com/lay295/TwitchDownloader)
+   - Description: Download Twitch VODs, clips and chat, and render chat into a video.
+
+## VK
+
+1. **VK People Search**
+   - Link: [VK People Search](https://vk.com/people)
+   - Description: VK's own people search, with filters such as location, age and education.
+
+2. **VK Community Search**
+   - Link: [VK Community Search](https://vk.com/communities)
+   - Description: VK's own search for groups and public pages.
+
+3. **VK.watch**
+   - Link: [VK.watch](https://vk.watch/)
+   - Description: Archive of VK profiles that can be searched by ID, username, location and other filters.
+
+4. **220vk**
+   - Link: [220vk](https://220vk.com/)
+   - Description: Extra lookups for VK profiles, such as hidden friends. Interface in Russian.
+
+5. **Photo-Map**
+   - Link: [Photo-Map](https://photo-map.ru/)
+   - Description: Search geotagged VK photos on a map. Interface in Russian.
+
+## Steam
+
+1. **SteamID I/O**
+   - Link: [SteamID I/O](https://steamid.io/)
+   - Description: Convert between Steam ID formats and look up the profile behind an ID or custom URL.
+
+2. **SteamDB Calculator**
+   - Link: [SteamDB Calculator](https://steamdb.info/calculator/)
+   - Description: Shows a public Steam profile's games, playtime and estimated account value.
+
+3. **SteamID Finder**
+   - Link: [SteamID Finder](https://www.steamidfinder.com/)
+   - Description: Find a Steam ID from a profile URL or name.
 
 ## Other
 
