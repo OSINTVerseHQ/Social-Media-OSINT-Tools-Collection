@@ -933,6 +933,10 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [Jev Social](https://github.com/socai-io/jev-social)
    - Description: Open-source research agent that searches Instagram, TikTok and LinkedIn in your local browser session and writes reports that cite the captured posts.
 
+5. **wyper AI Fact-Check**
+   - Link: [wyper AI Fact-Check](https://wyper.io/fact-check.html)
+   - Description: AI-assisted check of an X post, claim, image or video that lists the sources it used and shows where its two models disagree. Web app and browser extension with a free tier.
+
 ## Further reading and resources
 
 - [Awesome OSINT](https://github.com/jivoi/awesome-osint) – a broader curated list covering every OSINT discipline.
