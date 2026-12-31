@@ -884,7 +884,7 @@ Most social media investigations start from a username, email or phone number. T
     - Description: Scrape members and media from Telegram groups.
 
 13. **Telepathy**
-    - Link: [Telepathy](https://github.com/jordanwildon/Telepathy)
+    - Link: [Telepathy](https://github.com/prose-intelligence-ltd/Telepathy-Community)
     - Description: Toolkit for investigating Telegram chats and accounts.
     - Install: `ot install telepathy`
 
