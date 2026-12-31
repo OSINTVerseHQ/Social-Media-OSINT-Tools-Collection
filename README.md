@@ -642,6 +642,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [AddMeS](https://addmes.io/)
     - Description: "Add me" directory of Snapchat users.
 
+13. **ViewSnapStories**
+    - Link: [ViewSnapStories](https://viewsnapstories.com/)
+    - Description: View and download public Snapchat stories without logging in.
+
 ## WhatsApp
 
 1. **checkwa**
