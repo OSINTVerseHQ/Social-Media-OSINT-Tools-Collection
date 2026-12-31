@@ -259,6 +259,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [ig-harvester](https://github.com/anurag-panda-dev/ig-harvester)
     - Description: Open-source Playwright collector that saves posts, comment threads, followers and following through your own logged-in Chrome, with JSON, CSV and SQLite export and a local analysis dashboard.
 
+20. **StoryLurk Post Viewer**
+    - Link: [StoryLurk Post Viewer](https://storylurk.com/instagram-post-viewer/)
+    - Description: Browse the photos and videos in a public account's posts and carousels without signing in.
+
 ## LinkedIn
 
 1. **RecruitEm**
