@@ -107,6 +107,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [Consensus OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT)
     - Description: Local command-line tool that finds profiles by username, email or phone number, with enriched results and evidence graphs.
 
+11. **Social Fetch**
+    - Link: [Social Fetch](https://www.socialfetch.dev)
+    - Description: API and MCP server for public profiles, posts, comments and video transcripts across TikTok, Instagram, YouTube, X, Reddit, LinkedIn and other platforms. 100 free credits, then paid.
+
 ## Facebook
 
 1. **Facebook Recover Lookup**
