@@ -658,6 +658,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [ViewSnapStories](https://viewsnapstories.com/)
     - Description: View and download public Snapchat stories without logging in.
 
+14. **SnapDataHub**
+    - Link: [SnapDataHub](https://snapdatahub.com)
+    - Description: Public Snapchat creator analytics: subscriber counts, Spotlight views and engagement for a public profile, without logging in. Some features are paid.
+
 ## WhatsApp
 
 1. **checkwa**
