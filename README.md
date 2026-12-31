@@ -883,6 +883,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [OnlySeeka](https://www.onlyseeka.com)
     - Description: Search OnlyFans creators by name, niche, price and location.
 
+19. **VerifiedHer**
+    - Link: [VerifiedHer](https://verifiedher.com/)
+    - Description: Registry of creator pages that record whether a creator is a real person or an AI persona, with their official accounts and known impersonation patterns.
+
 ## TikTok
 
 1. **Mavekite**
