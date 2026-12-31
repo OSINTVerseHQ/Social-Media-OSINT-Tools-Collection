@@ -1,0 +1,56 @@
+name: Suggest a tool
+description: Propose a tool for the list
+title: "Add <tool name> to <section>"
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Username and cross-platform search
+        - Facebook
+        - Instagram
+        - LinkedIn
+        - X (Twitter)
+        - Pinterest
+        - Reddit
+        - GitHub
+        - Snapchat
+        - WhatsApp
+        - Telegram
+        - Discord
+        - YouTube
+        - OnlyFans
+        - TikTok
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do for an investigator?
+      description: One or two plain sentences. Say whether it is free, paid or needs an account.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Do you build or work on this tool?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true

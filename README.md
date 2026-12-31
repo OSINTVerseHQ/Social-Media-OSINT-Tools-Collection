@@ -939,7 +939,24 @@ We keep adding tools to this repo. You can also suggest one by opening an issue 
 
 ## Contributions
 
-Contributions are always welcome! Open an issue or a pull request, or reach us on any of the channels below with suggestions.
+Contributions are always welcome! To suggest a tool, open a pull request or use the [Suggest a tool](https://github.com/OSINTVerseHQ/Social-Media-OSINT-Tools-Collection/issues/new/choose) issue form. To report a dead link or a tool that has shut down, use the same page.
+
+When you add a tool:
+
+- Put it at the end of the section it fits, in this format:
+
+  ```markdown
+  N. **Tool name**
+     - Link: [Tool name](https://example.com)
+     - Description: One plain sentence on what it does for an investigator.
+  ```
+
+- Send one tool per pull request, with one entry per tool.
+- The tool must be reachable, working and useful for social media OSINT.
+- Say in the description if it is paid or needs an account.
+- If you build or work on the tool, say so in the pull request.
+
+You can also reach us on any of the channels below.
 
 - Email: [hi@osintverse.com](mailto:hi@osintverse.com)
 - Website: [osintverse.com](https://osintverse.com)
