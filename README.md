@@ -121,9 +121,9 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [Facebook Recover Lookup](https://www.facebook.com/login/identify?ctx=recover)
    - Description: Check whether a given email or phone number is associated with a Facebook account.
 
-2. **CrowdTangle Link Checker** *(discontinued by Meta in August 2024; kept for reference)*
-   - Link: [CrowdTangle Link Checker](https://apps.crowdtangle.com/chrome-extension)
-   - Description: Showed the Facebook posts, Instagram posts, tweets and subreddits that mention a link.
+2. **Meta Content Library**
+   - Link: [Meta Content Library](https://transparency.meta.com/researchtools/meta-content-library/)
+   - Description: Meta's replacement for CrowdTangle, which it shut down in August 2024. Search public content from Facebook, Instagram and Threads. Access needs an approved application and is aimed at academic and non-profit researchers.
 
 3. **Social Searcher**
    - Link: [Social Searcher](https://www.social-searcher.com/)
@@ -183,87 +183,75 @@ Most social media investigations start from a username, email or phone number. T
 
 ## Instagram
 
-1. **SnapInsta**
-   - Link: [SnapInsta](https://snapinsta.app)
-   - Description: Download photos, videos, IGTV and more from a public Instagram account.
-
-2. **IFTTT Integrations**
+1. **IFTTT Integrations**
    - Link: [IFTTT Instagram integrations](https://ifttt.com/instagram)
    - Description: Popular Instagram workflows and automations.
 
-3. **Picuki**
+2. **Picuki**
    - Link: [Picuki](https://www.picuki.com/)
    - Description: Browse publicly available Instagram content without logging in.
 
-4. **Imginn**
+3. **Imginn**
    - Link: [Imginn](https://imginn.io/)
    - Description: View and download Instagram content in one place.
 
-5. **Instaloader**
+4. **Instaloader**
    - Link: [Instaloader](https://github.com/instaloader/instaloader)
    - Description: Download pictures or videos along with their captions and other metadata from Instagram.
    - Install: `ot install instaloader`
 
-6. **SoIG**
+5. **SoIG**
    - Link: [SoIG](https://github.com/yezz123/SoIG)
    - Description: Collects a range of information from an Instagram account that you can't see from the profile alone.
 
-7. **Osintgram**
+6. **Osintgram**
    - Link: [Osintgram](https://github.com/Datalux/Osintgram)
    - Description: Interactive shell to collect, analyze and run reconnaissance on Instagram accounts.
 
-8. **Toutatis**
+7. **Toutatis**
    - Link: [Toutatis](https://github.com/megadose/toutatis)
    - Description: Extract information such as emails, phone numbers and IDs from Instagram accounts.
    - Install: `ot install toutatis`
 
-9. **instalooter**
+8. **instalooter**
    - Link: [instalooter](https://pypi.org/project/instalooter/)
    - Description: Download any picture or video from an Instagram profile without API access.
 
-10. **instagram_monitor**
-    - Link: [instagram_monitor](https://github.com/misiektoja/instagram_monitor)
-    - Description: Track an Instagram account's activity and profile changes over time, with notifications.
-    - Install: `ot install instagram-monitor`
+9. **instagram_monitor**
+   - Link: [instagram_monitor](https://github.com/misiektoja/instagram_monitor)
+   - Description: Track an Instagram account's activity and profile changes over time, with notifications.
+   - Install: `ot install instagram-monitor`
 
-11. **Instagram Location Search**
+10. **Instagram Location Search**
     - Link: [Instagram Location Search](https://github.com/bellingcat/instagram-location-search)
     - Description: Bellingcat tool that finds Instagram location IDs near given coordinates.
     - Install: `ot install instagram-location-search`
 
-12. **Exportgram**
+11. **Exportgram**
     - Link: [Exportgram](https://exportgram.net/)
     - Description: Export Instagram comments to Excel, CSV and JSON.
 
-13. **Profile Analyzer**
+12. **Profile Analyzer**
     - Link: [Profile Analyzer](https://inflact.com/tools/profile-analyzer/)
     - Description: Free statistics for any public Instagram profile.
 
-14. **Find Instagram User ID**
+13. **Find Instagram User ID**
     - Link: [Find Instagram User ID](https://www.codeofaninja.com/tools/find-instagram-user-id/)
     - Description: Get an Instagram account's numeric ID from its username.
 
-15. **Instahunt**
+14. **Instahunt**
     - Link: [Instahunt](https://instahunt.huntintel.io/)
     - Description: Find Instagram posts around a location.
 
-16. **InstaFreeView**
-    - Link: [InstaFreeView](https://instafreeview.com/)
-    - Description: View Instagram profile posts without logging in.
-
-17. **InstaNavigation**
-    - Link: [InstaNavigation](https://instanavigation.com/)
-    - Description: Anonymous Instagram story viewing.
-
-18. **insto**
+15. **insto**
     - Link: [insto](https://github.com/subzeroid/insto)
     - Description: Interactive Instagram OSINT CLI with a scriptable one-shot mode, snapshot and diff watching, and Maltego CSV export. Uses the HikerAPI service by default, so no Instagram login is needed, with an optional aiograpi backend for data behind the login wall.
 
-19. **ig-harvester**
+16. **ig-harvester**
     - Link: [ig-harvester](https://github.com/anurag-panda-dev/ig-harvester)
     - Description: Open-source Playwright collector that saves posts, comment threads, followers and following through your own logged-in Chrome, with JSON, CSV and SQLite export and a local analysis dashboard.
 
-20. **StoryLurk Post Viewer**
+17. **StoryLurk Post Viewer**
     - Link: [StoryLurk Post Viewer](https://storylurk.com/instagram-post-viewer/)
     - Description: Browse the photos and videos in a public account's posts and carousels without signing in.
 
@@ -344,67 +332,63 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [SocialData API](https://socialdata.tools/)
    - Description: Unofficial X API alternative for historical tweets, profiles, lists and Spaces.
 
-7. **Social Bearing**
-   - Link: [Social Bearing](https://socialbearing.com/)
-   - Description: Insights and analytics for tweets and timelines.
-
-8. **Tinfoleak**
+7. **Tinfoleak**
    - Link: [Tinfoleak](https://tinfoleak.com/)
    - Description: Search for information leaks from X users.
 
-9. **OSoMe Network Tool**
+8. **OSoMe Network Tool**
    - Link: [Network Tool](https://osome.iu.edu/tools/networks/)
    - Description: Explore how information spreads across X with an interactive network.
 
-10. **Foller**
-    - Link: [Foller](https://foller.me/)
-    - Description: Analytics and topics for any public X profile.
+9. **Foller**
+   - Link: [Foller](https://foller.me/)
+   - Description: Analytics and topics for any public X profile.
 
-11. **SimpleScraper OSINT**
+10. **SimpleScraper OSINT**
     - Link: [SimpleScraper OSINT](https://airtable.com/appyDhNeSetZU0rIw/shrceHfvukijgln9q/tblxgilU0SzfXNEwS/viwde4ACDDOpeJ8aO?blocks=bipxY3tKD5Lx0wmEU)
     - Description: An Airtable that scrapes OSINT-related X accounts and saves tweets that contain coordinates.
 
-12. **Deleted Tweet Finder**
+11. **Deleted Tweet Finder**
     - Link: [Deleted Tweet Finder](https://cache.digitaldigging.org/)
     - Description: Search for deleted tweets across multiple archival services.
 
-13. **Aware Online Twitter Search Tool**
+12. **Aware Online Twitter Search Tool**
     - Link: [Twitter search tool](https://www.aware-online.com/en/osint-tools/twitter-search-tool/)
     - Description: Build advanced search queries for X.
 
-14. **Twitter Video Downloader**
+13. **Twitter Video Downloader**
     - Link: [Twitter Video Downloader](https://twittervideodownloader.com/)
     - Description: Download videos and GIFs from tweets.
 
-15. **Download Twitter Data**
+14. **Download Twitter Data**
     - Link: [Download Twitter Data](https://www.twtdata.com/)
     - Description: Download X data as CSV by handle, keyword, hashtag, list ID or Space ID.
 
-16. **Twitonomy**
+15. **Twitonomy**
     - Link: [Twitonomy](https://www.twitonomy.com/)
     - Description: Detailed analytics for X accounts.
 
-17. **TweeterID**
+16. **TweeterID**
     - Link: [TweeterID](https://tweeterid.com/)
     - Description: Convert an X handle to its numeric ID and back.
 
-18. **BirdHunt**
+17. **BirdHunt**
     - Link: [BirdHunt](https://birdhunt.huntintel.io/)
     - Description: Find posts around a location.
 
-19. **PeekVault**
+18. **PeekVault**
     - Link: [PeekVault](https://peekvault.com/)
     - Description: Search an account's public posts in the Internet Archive index, including deleted ones, preview the archived snapshots and export the results. Limited free daily use.
 
-20. **TwiFlux**
+19. **TwiFlux**
     - Link: [TwiFlux](https://twiflux.com/)
     - Description: Browser-based X utilities: video, image, tweet and thread downloaders, format converters and a search builder.
 
-21. **Twitee**
+20. **Twitee**
     - Link: [Twitee](https://twitee.co/)
     - Description: Browser-based viewer for public X profiles, posts and media without an X account.
 
-22. **Deleted Tweets Finder**
+21. **Deleted Tweets Finder**
     - Link: [Deleted Tweets Finder](https://deletedtweetsfinder.com/)
     - Description: Scan a username's Wayback Machine captures across twitter.com, x.com and mobile.twitter.com, and check which posts have since been deleted. Free scan; bulk exports are paid.
 
@@ -442,193 +426,156 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [F5Bot](https://f5bot.com)
    - Description: Email notifications for new Reddit posts matching your keywords.
 
-2. **Karma Decay**
-   - Link: [Karma Decay](http://karmadecay.com)
-   - Description: Reverse image search for reposted images on Reddit.
-
-3. **Mostly Harmless**
+2. **Mostly Harmless**
    - Link: [Mostly Harmless](http://kerrick.github.io/Mostly-Harmless/#features)
    - Description: Browser extension that shows Reddit discussions about the page you're on.
 
-4. **OSINT Combine: Reddit Post Analyser**
-   - Link: [Reddit Post Analyser](https://www.osintcombine.com/reddit-post-analyser)
-   - Description: Analyze and gather information from Reddit posts.
-
-5. **PhantomBuster**
+3. **PhantomBuster**
    - Link: [PhantomBuster](https://phantombuster.com/phantombuster?category=reddit)
    - Description: Automation suite with Reddit data extraction.
 
-6. **rdddeck**
+4. **rdddeck**
    - Link: [rdddeck](https://rdddeck.com)
    - Description: Real-time dashboard for monitoring multiple subreddits.
 
-7. **Readr for Reddit**
+5. **Readr for Reddit**
    - Link: [Readr for Reddit](https://chrome.google.com/webstore/detail/readr-forreddit/molhdaofohigaepljchpmfablknhabmo)
    - Description: Chrome extension for an improved Reddit reading experience.
 
-8. **Reddit Archive**
-   - Link: [Reddit Archive](http://www.redditarchive.com)
-   - Description: Archive of Reddit front pages for historical reference.
-
-9. **Reddit Comment Search**
+6. **Reddit Comment Search**
    - Link: [Reddit Comment Search](https://redditcommentsearch.com)
    - Description: Search a user's Reddit comments.
 
-10. **Redditery**
-    - Link: [Redditery](http://www.redditery.com)
-    - Description: Explore Reddit posts and comments by various criteria.
+7. **Redditery**
+   - Link: [Redditery](http://www.redditery.com)
+   - Description: Explore Reddit posts and comments by various criteria.
 
-11. **Hacks (EdOverflow)**
-    - Link: [Hacks](https://github.com/EdOverflow/hacks)
-    - Description: Collection of web tricks and tools, including Reddit techniques.
+8. **Hacks (EdOverflow)**
+   - Link: [Hacks](https://github.com/EdOverflow/hacks)
+   - Description: Collection of web tricks and tools, including Reddit techniques.
 
-12. **Reddit List**
-    - Link: [Reddit List](http://redditlist.com)
-    - Description: Directory of popular subreddits by category.
+9. **Reddit List**
+   - Link: [Reddit List](http://redditlist.com)
+   - Description: Directory of popular subreddits by category.
 
-13. **RedditP**
+10. **RedditP**
     - Link: [RedditP](https://www.redditp.com)
     - Description: View a subreddit's images as a full-screen slideshow.
 
-14. **Reddit Search**
+11. **Reddit Search**
     - Link: [Reddit Search (realsrikar)](https://realsrikar.github.io/reddit-search)
     - Link: [Reddit Search (cemulate)](http://cemulate.github.io/reddit-search)
-    - Link: [Reddit Search (redditsearch.io)](https://www.redditsearch.io)
     - Link: [Reddit Search (reddit-search)](http://reddit-search.surge.sh)
     - Link: [Reddit Search (react-reddit-search-app)](https://react-reddit-search-app.web.app)
     - Link: [Finddit](https://viralharia.github.io/finddit)
     - Description: Various tools for searching posts and comments on Reddit.
 
-15. **Reddit Shell**
-    - Link: [Reddit Shell](https://redditshell.com)
-    - Description: Command-line style interface for browsing Reddit.
-
-16. **Reddit Stream**
+12. **Reddit Stream**
     - Link: [Reddit Stream](http://reddit-stream.com)
     - Description: Live stream of comments in a Reddit thread.
 
-17. **Reddit Enhancement Suite**
+13. **Reddit Enhancement Suite**
     - Link: [Reddit Enhancement Suite (Chrome)](https://chrome.google.com/webstore/detail/redditenhancementsuite/kbmfpngjjgdllneeigpgjifpgocmfgmb)
     - Link: [Reddit Enhancement Suite (Firefox)](https://addons.mozilla.org/en-GB/firefox/addon/reddit-enhancement-suite)
     - Description: Browser extension that adds features to Reddit browsing.
 
-18. **Reddit User Analyser**
+14. **Reddit User Analyser**
     - Link: [Reddit User Analyser](https://atomiks.github.io/reddit-user-analyser)
     - Description: Analyze and visualize the activity of a Reddit user.
 
-19. **redditvids**
+15. **redditvids**
     - Link: [redditvids](https://redditvids.com)
     - Description: Watch Reddit videos and browse video subreddits.
 
-20. **Redective**
-    - Link: [Redective](http://redective.com)
-    - Description: Investigate Reddit users based on their post history.
-
-21. **Reditr**
+16. **Reditr**
     - Link: [Reditr](http://reditr.com)
     - Description: Desktop Reddit client.
 
-22. **Reeddit**
+17. **Reeddit**
     - Link: [Reeddit](https://reedditapp.com)
     - Description: Minimal Reddit web client.
 
-23. **ReSavr**
+18. **ReSavr**
     - Link: [ReSavr](https://www.resavr.com)
     - Description: Find deleted Reddit comments.
 
-24. **SMAT**
+19. **SMAT**
     - Link: [SMAT](https://www.smat-app.com/timeline)
     - Description: Social media analysis toolkit for tracking terms over time, including on Reddit.
 
-25. **socid_extractor**
+20. **socid_extractor**
     - Link: [socid_extractor](https://github.com/soxoj/socid_extractor)
     - Description: Turn a profile URL from Reddit and 150+ other sites into a structured record.
     - Install: `ot install socid-extractor`
 
-26. **Suggest me a subreddit**
+21. **Suggest me a subreddit**
     - Link: [Suggest me a subreddit](https://nikas.praninskas.com/suggest-subreddit)
     - Description: Subreddit recommendations based on your interests.
 
-27. **Subreddits**
+22. **Subreddits**
     - Link: [Subreddits](http://subreddits.org)
     - Description: Directory of active subreddits by category.
 
-28. **uforio**
+23. **uforio**
     - Link: [uforio](http://uforio.com)
     - Description: Word clouds from Reddit comment threads.
 
-29. **Universal Reddit Scraper (URS)**
+24. **Universal Reddit Scraper (URS)**
     - Link: [Universal Reddit Scraper (URS)](https://github.com/JosephLai241/URS)
     - Description: Scrape Reddit posts, comments and users for analysis.
 
-30. **Vizit**
+25. **Vizit**
     - Link: [Vizit](https://redditstuff.github.io/sna/vizit)
     - Description: Visualize relationships between subreddits.
 
-31. **Wisdom of Reddit**
+26. **Wisdom of Reddit**
     - Link: [Wisdom of Reddit](https://wisdomofreddit.com)
     - Description: Search insightful Reddit comments.
 
 ## GitHub
 
-1. **Awesome Lists**
-   - Link: [Awesome Lists](http://awesomelists.top)
-   - Description: Searchable index of "awesome" lists on GitHub.
-
-2. **CoderStats**
-   - Link: [CoderStats](https://coderstats.net)
-   - Description: Coding activity statistics for a GitHub user.
-
-3. **commit-stream**
-   - Link: [commit-stream](https://github.com/x1sec/commit-stream)
-   - Description: Monitor GitHub commits in real time, filtered by email domain or keyword.
-
-4. **Digital Privacy**
+1. **Digital Privacy**
    - Link: [Digital Privacy](https://github.com/ffffffff0x/Digital-Privacy)
    - Description: Collection of resources on digital privacy and security.
 
-5. **Find GitHub User ID**
+2. **Find GitHub User ID**
    - Link: [Find GitHub User ID](http://caius.github.io/github_id)
    - Description: Find the numeric ID of a GitHub user.
 
-6. **GH Archive**
+3. **GH Archive**
    - Link: [GH Archive](http://www.gharchive.org)
    - Description: Public dataset of GitHub activity events.
 
-7. **Git-Awards**
-   - Link: [Git-Awards](http://git-awards.com)
-   - Description: Ranks GitHub users by stars per language and location.
-
-8. **GitGot**
+4. **GitGot**
    - Link: [GitGot](https://github.com/BishopFox/GitGot)
    - Description: Semi-automated, feedback-driven tool for searching public GitHub data for secrets.
 
-9. **gitGraber**
+5. **gitGraber**
    - Link: [gitGraber](https://github.com/hisxo/gitGraber)
    - Description: Monitor GitHub for sensitive data in real time.
 
-10. **git-hound**
-    - Link: [git-hound](https://github.com/tillson/git-hound)
-    - Description: Find sensitive information exposed in GitHub repositories.
+6. **git-hound**
+   - Link: [git-hound](https://github.com/tillson/git-hound)
+   - Description: Find sensitive information exposed in GitHub repositories.
 
-11. **GitHub Dorks**
-    - Link: [GitHub Dorks](https://github.com/techgaun/github-dorks)
-    - Description: GitHub search queries for finding sensitive information.
+7. **GitHub Dorks**
+   - Link: [GitHub Dorks](https://github.com/techgaun/github-dorks)
+   - Description: GitHub search queries for finding sensitive information.
 
-12. **GitHub Stars**
-    - Link: [GitHub Stars](http://githubstars.com)
-    - Description: Showcases popular GitHub repositories.
+8. **GitHub Stars**
+   - Link: [GitHub Stars](http://githubstars.com)
+   - Description: Showcases popular GitHub repositories.
 
-13. **GitHub Trending RSS**
-    - Link: [GitHub Trending RSS](https://mshibanami.github.io/GitHubTrendingRSS)
-    - Description: RSS feeds for trending repositories.
+9. **GitHub Trending RSS**
+   - Link: [GitHub Trending RSS](https://mshibanami.github.io/GitHubTrendingRSS)
+   - Description: RSS feeds for trending repositories.
 
-14. **GitHub Username Search Engine**
+10. **GitHub Username Search Engine**
     - Link: [GitHub Username Search Engine (jonnygovish)](https://jonnygovish.github.io/Github-username-search-engine)
     - Link: [GitHub Username Search Engine (githubnotes)](https://githubnotes-47071.firebaseapp.com/#/?_k=n0bgxn)
     - Description: Search for GitHub users with filters.
 
-15. **GitHut**
+11. **GitHut**
     - Link: [GitHut](https://githut.info)
     - Description: Statistics and visualizations of programming languages on GitHub.
 
@@ -638,55 +585,47 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [addmeContacts](http://add-me-contacts.com)
    - Description: Directory of usernames for Snapchat and other platforms.
 
-2. **AddMeSnaps**
-   - Link: [AddMeSnaps](https://www.addmesnaps.com)
-   - Description: Directory for discovering Snapchat users.
-
-3. **ChatToday**
+2. **ChatToday**
    - Link: [ChatToday](https://chattoday.com)
    - Description: Directory of usernames for chat apps.
 
-4. **Gebruikersnamen: Snapchat**
+3. **Gebruikersnamen: Snapchat**
    - Link: [Gebruikersnamen: Snapchat](https://gebruikersnamen.nl/snapchat)
    - Description: Find Snapchat usernames.
 
-5. **GhostCodes**
+4. **GhostCodes**
    - Link: [GhostCodes](https://www.ghostcodes.com)
    - Description: Discover Snapchat users and their stories.
 
-6. **OSINT Combine: Snapchat Multi-Viewer**
-   - Link: [Snapchat Multi-Viewer](https://www.osintcombine.com/snapchat-multi-viewer)
-   - Description: View public Snap Map content from several locations at once.
-
-7. **Snap Map**
+5. **Snap Map**
    - Link: [Snap Map](https://map.snapchat.com)
    - Description: Public Snaps from around the world on a map.
 
-8. **snapchat-map-scraper**
+6. **snapchat-map-scraper**
    - Link: [snapchat-map-scraper](https://github.com/nemec/snapchat-map-scraper)
    - Description: Scrape public Snapchat stories from the Snap Map.
 
-9. **Snap Political Ads Library**
+7. **Snap Political Ads Library**
    - Link: [Snap Political Ads Library](https://www.snap.com/en-GB/political-ads)
    - Description: Snapchat's library of political ads.
 
-10. **Social Finder**
-    - Link: [Social Finder](https://socialfinder.app)
-    - Description: Search for social media profiles across platforms.
+8. **Social Finder**
+   - Link: [Social Finder](https://socialfinder.app)
+   - Description: Search for social media profiles across platforms.
 
-11. **SnapIntel**
-    - Link: [SnapIntel](https://github.com/Kr0wZ/SnapIntel)
-    - Description: Python tool that gathers information about Snapchat users.
+9. **SnapIntel**
+   - Link: [SnapIntel](https://github.com/Kr0wZ/SnapIntel)
+   - Description: Python tool that gathers information about Snapchat users.
 
-12. **AddMeS**
+10. **AddMeS**
     - Link: [AddMeS](https://addmes.io/)
     - Description: "Add me" directory of Snapchat users.
 
-13. **ViewSnapStories**
+11. **ViewSnapStories**
     - Link: [ViewSnapStories](https://viewsnapstories.com/)
     - Description: View and download public Snapchat stories without logging in.
 
-14. **SnapDataHub**
+12. **SnapDataHub**
     - Link: [SnapDataHub](https://snapdatahub.com)
     - Description: Public Snapchat creator analytics: subscriber counts, Spotlight views and engagement for a public profile, without logging in. Some features are paid.
 
@@ -700,15 +639,11 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [WhatsApp Fake Chat](http://www.fakewhats.com/generator)
    - Description: Generate fake WhatsApp conversations. Useful for training and for recognizing fabricated screenshots.
 
-3. **WhatsappMonitor**
-   - Link: [WhatsappMonitor](https://github.com/ErikTschierschke/WhatsappMonitor)
-   - Description: Monitor and analyze WhatsApp activity.
-
-4. **whatsfoto**
+3. **whatsfoto**
    - Link: [whatsfoto](https://github.com/zoutepopcorn/whatsfoto)
    - Description: Download WhatsApp profile pictures.
 
-5. **whatsapp-osint**
+4. **whatsapp-osint**
    - Link: [whatsapp-osint](https://github.com/jasperan/whatsapp-osint)
    - Description: Log a WhatsApp account's online and offline events.
    - Install: `ot install whatsapp-osint`
