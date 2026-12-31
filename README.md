@@ -372,6 +372,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [BirdHunt](https://birdhunt.huntintel.io/)
     - Description: Find posts around a location.
 
+19. **PeekVault**
+    - Link: [PeekVault](https://peekvault.com/)
+    - Description: Search an account's public posts in the Internet Archive index, including deleted ones, preview the archived snapshots and export the results. Limited free daily use.
+
 ## Pinterest
 
 1. **DownAlbum**
