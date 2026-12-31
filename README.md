@@ -111,6 +111,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [Social Fetch](https://www.socialfetch.dev)
     - Description: API and MCP server for public profiles, posts, comments and video transcripts across TikTok, Instagram, YouTube, X, Reddit, LinkedIn and other platforms. 100 free credits, then paid.
 
+12. **MyOSINT Username Checker**
+    - Link: [MyOSINT Username Checker](https://www.myosintapp.com/username-checker.html)
+    - Description: Browser-based username check across 100 sites that marks inconclusive results as unknown instead of guessing. Limited free use without an account; paid plans for more.
+
 ## Facebook
 
 1. **Facebook Recover Lookup**
@@ -924,6 +928,10 @@ Most social media investigations start from a username, email or phone number. T
 19. **VerifiedHer**
     - Link: [VerifiedHer](https://verifiedher.com/)
     - Description: Registry of creator pages that record whether a creator is a real person or an AI persona, with their official accounts and known impersonation patterns.
+
+20. **OnlyRegistry**
+    - Link: [OnlyRegistry](https://onlyregistry.com/)
+    - Description: Check whether an OnlyFans username exists, and search creators by display name, niche, country and price.
 
 ## TikTok
 
