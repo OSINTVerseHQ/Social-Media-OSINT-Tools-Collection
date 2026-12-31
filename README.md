@@ -103,6 +103,10 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [SearchIn](https://osintverse.com/searchin)
    - Description: Web-based search across breach, people, social and domain data providers from one email, username or phone number, with results kept in a case. Paid per lookup; useful when you need provider data that free tools don't reach.
 
+10. **Consensus OSINT**
+    - Link: [Consensus OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT)
+    - Description: Local command-line tool that finds profiles by username, email or phone number, with enriched results and evidence graphs.
+
 ## Facebook
 
 1. **Facebook Recover Lookup**
