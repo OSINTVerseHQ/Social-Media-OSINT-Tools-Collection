@@ -1,0 +1,18 @@
+name: Report a problem with an entry
+description: A dead link, a discontinued tool or a wrong description
+title: "<tool name>: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: Tool name and section
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: For example the link is dead, the tool was shut down, or it now needs payment. Add a replacement link if you know one.
+    validations:
+      required: true
