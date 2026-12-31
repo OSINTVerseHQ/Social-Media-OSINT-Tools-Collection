@@ -396,6 +396,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [Twitee](https://twitee.co/)
     - Description: Browser-based viewer for public X profiles, posts and media without an X account.
 
+22. **Deleted Tweets Finder**
+    - Link: [Deleted Tweets Finder](https://deletedtweetsfinder.com/)
+    - Description: Scan a username's Wayback Machine captures across twitter.com, x.com and mobile.twitter.com, and check which posts have since been deleted. Free scan; bulk exports are paid.
+
 ## Pinterest
 
 1. **DownAlbum**
