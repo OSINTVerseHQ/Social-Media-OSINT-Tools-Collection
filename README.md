@@ -781,6 +781,10 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [Disboard](https://disboard.org/)
    - Description: List and find public Discord servers.
 
+8. **VaultCord Discord ID Lookup**
+   - Link: [VaultCord Discord ID Lookup](https://vaultcord.com/tools/discord-id-lookup)
+   - Description: Discord profile lookup by user ID, including avatar, profile decorations, badges and account age.
+
 ## YouTube
 
 1. **Yark**
