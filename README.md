@@ -27,10 +27,15 @@ Maintained by the [OSINTverse](https://osintverse.com) team. Pull requests are w
 17. [YouTube](#youtube)
 18. [OnlyFans](#onlyfans)
 19. [TikTok](#tiktok)
-20. [Other](#other)
-21. [Further reading and resources](#further-reading-and-resources)
-22. [FAQ](#faq)
-23. [Contributions](#contributions)
+20. [Bluesky](#bluesky)
+21. [Mastodon and the Fediverse](#mastodon-and-the-fediverse)
+22. [Twitch](#twitch)
+23. [VK](#vk)
+24. [Steam](#steam)
+25. [Other](#other)
+26. [Further reading and resources](#further-reading-and-resources)
+27. [FAQ](#faq)
+28. [Contributions](#contributions)
 
 ## What is OSINT
 
@@ -115,6 +120,53 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [MyOSINT Username Checker](https://www.myosintapp.com/username-checker.html)
     - Description: Browser-based username check across 100 sites that marks inconclusive results as unknown instead of guessing. Limited free use without an account; paid plans for more.
 
+13. **WhatsMyName Web**
+    - Link: [WhatsMyName Web](https://whatsmyname.app/)
+    - Description: Check a username across hundreds of sites in the browser, using the community-maintained WhatsMyName dataset.
+
+14. **Social Analyzer**
+    - Link: [Social Analyzer](https://github.com/qeeqbox/social-analyzer)
+    - Description: API, CLI and web app that finds a person's profiles across about 1,000 social media sites and websites.
+
+15. **Snoop**
+    - Link: [Snoop](https://github.com/snooppr/snoop)
+    - Description: Username search across a large database of sites, with strong coverage of Russian-language platforms.
+
+16. **Aliens Eye**
+    - Link: [Aliens Eye](https://github.com/arxhr007/Aliens_eye)
+    - Description: Find links to social media accounts by username.
+    - Install: `ot install aliens-eye`
+
+17. **GHunt**
+    - Link: [GHunt](https://github.com/mxrch/GHunt)
+    - Description: Investigate a Google account from an email address: profile details, public reviews, Maps contributions and more.
+    - Install: `ot install ghunt`
+
+18. **Ignorant**
+    - Link: [Ignorant](https://github.com/megadose/ignorant)
+    - Description: Check whether a phone number is registered on sites such as Instagram and Snapchat.
+    - Install: `ot install ignorant`
+
+19. **PhoneInfoga**
+    - Link: [PhoneInfoga](https://github.com/sundowndev/phoneinfoga)
+    - Description: Gather information on international phone numbers, such as carrier and line type, and generate search queries for the number's footprint.
+
+20. **Epieos**
+    - Link: [Epieos](https://epieos.com/)
+    - Description: Find accounts linked to an email address or phone number, including the Google account behind an email. Free and paid results.
+
+21. **OSINT Industries**
+    - Link: [OSINT Industries](https://www.osint.industries/)
+    - Description: Real-time lookup of the accounts registered to an email, phone number or username across many services. Paid.
+
+22. **Predicta Search**
+    - Link: [Predicta Search](https://predictasearch.com)
+    - Description: Reverse lookup of an email, phone number, username or name across social accounts. Paid.
+
+23. **NAMINT**
+    - Link: [NAMINT](https://seintpl.github.io/NAMINT/)
+    - Description: Enter a first, middle and last name to get likely username and email patterns with ready-made search links.
+
 ## Facebook
 
 1. **Facebook Recover Lookup**
@@ -180,6 +232,18 @@ Most social media investigations start from a username, email or phone number. T
 16. **Search is Back**
     - Link: [Search is Back](https://searchisback.com/)
     - Description: Find people and events on Facebook by location, relationships and more.
+
+17. **Meta Ad Library**
+    - Link: [Meta Ad Library](https://www.facebook.com/ads/library/)
+    - Description: Search the ads running on Facebook and Instagram, and archived political and issue ads, by advertiser or keyword.
+
+18. **Have I Been Zuckered**
+    - Link: [Have I Been Zuckered](https://haveibeenzuckered.com/)
+    - Description: Check whether a phone number appears in the 2021 leak of 533 million Facebook accounts.
+
+19. **FDown**
+    - Link: [FDown](https://fdown.net)
+    - Description: Download public Facebook videos.
 
 ## Instagram
 
@@ -255,6 +319,18 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [StoryLurk Post Viewer](https://storylurk.com/instagram-post-viewer/)
     - Description: Browse the photos and videos in a public account's posts and carousels without signing in.
 
+18. **Osintgraph**
+    - Link: [Osintgraph](https://github.com/XD-MHLOO/Osintgraph)
+    - Description: Maps a target's Instagram data and relationships into Neo4j for social network analysis.
+
+19. **instagrapi**
+    - Link: [instagrapi](https://github.com/subzeroid/instagrapi)
+    - Description: Python library for Instagram's private API that many collection scripts build on. Needs a logged-in account.
+
+20. **StorySaver**
+    - Link: [StorySaver](https://www.storysaver.net/)
+    - Description: Download stories and highlights from public Instagram accounts.
+
 ## LinkedIn
 
 1. **RecruitEm**
@@ -305,6 +381,18 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [CrossLinked](https://github.com/m8sec/CrossLinked)
     - Description: Collects valid employee names from an organization through search engine scraping.
     - Install: `ot install crosslinked`
+
+13. **LinkedInDumper**
+    - Link: [LinkedInDumper](https://github.com/l4rm4nd/LinkedInDumper)
+    - Description: Dump a company's employee list from the LinkedIn API using your own session cookie.
+
+14. **linkedin2username**
+    - Link: [linkedin2username](https://github.com/initstring/linkedin2username)
+    - Description: Generate likely username lists from a company's employees on LinkedIn.
+
+15. **LinkedIn Ad Library**
+    - Link: [LinkedIn Ad Library](https://www.linkedin.com/ad-library/)
+    - Description: Search ads run on LinkedIn by advertiser, keyword, country and date.
 
 ## X (Twitter)
 
@@ -391,6 +479,30 @@ Most social media investigations start from a username, email or phone number. T
 21. **Deleted Tweets Finder**
     - Link: [Deleted Tweets Finder](https://deletedtweetsfinder.com/)
     - Description: Scan a username's Wayback Machine captures across twitter.com, x.com and mobile.twitter.com, and check which posts have since been deleted. Free scan; bulk exports are paid.
+
+22. **twscrape**
+    - Link: [twscrape](https://github.com/vladkens/twscrape)
+    - Description: Python library and CLI for X search, profiles, followers and timelines through its internal API, using your own accounts.
+
+23. **Username and Bio History**
+    - Link: [Username and Bio History](https://twitter.lolarchiver.com)
+    - Description: Username, display name and bio history for X accounts. Partly free.
+
+24. **Trends24**
+    - Link: [Trends24](https://trends24.in)
+    - Description: Trending topics on X by country and city, hour by hour.
+
+25. **Thread Reader**
+    - Link: [Thread Reader](https://threadreaderapp.com/)
+    - Description: Unrolls an X thread into a single page that is easy to read and archive.
+
+26. **ExportData**
+    - Link: [ExportData](https://www.exportdata.io/)
+    - Description: Export historical posts, followers and following lists. Paid.
+
+27. **The Twitter Stream Grab**
+    - Link: [The Twitter Stream Grab](https://archive.org/details/twitterstream)
+    - Description: Internet Archive collection of monthly JSON grabs from the public Twitter sample stream, starting in 2011.
 
 ## Pinterest
 
@@ -532,6 +644,30 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [Wisdom of Reddit](https://wisdomofreddit.com)
     - Description: Search insightful Reddit comments.
 
+27. **Arctic Shift**
+    - Link: [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift)
+    - Description: Search and download archived Reddit posts and comments through a web interface, API and data dumps. A working alternative to Pushshift.
+
+28. **PullPush**
+    - Link: [PullPush](https://pullpush.io/)
+    - Description: Pushshift-compatible API for searching archived Reddit posts and comments, including removed ones.
+
+29. **Reveddit**
+    - Link: [Reveddit](https://www.reveddit.com/)
+    - Description: Shows removed posts and comments for a username, subreddit or link.
+
+30. **RedditMetis**
+    - Link: [RedditMetis](https://redditmetis.com/)
+    - Description: Summary and statistics for a Reddit account: activity, top subreddits and frequent words.
+
+31. **Subreddit Stats**
+    - Link: [Subreddit Stats](https://subredditstats.com/)
+    - Description: Statistics for any subreddit, and related subreddits ranked by user overlap.
+
+32. **Bulk Downloader for Reddit**
+    - Link: [Bulk Downloader for Reddit](https://github.com/Serene-Arc/bulk-downloader-for-reddit)
+    - Description: Download posts, comments and media from subreddits, users or saved lists.
+
 ## GitHub
 
 1. **Digital Privacy**
@@ -578,6 +714,30 @@ Most social media investigations start from a username, email or phone number. T
 11. **GitHut**
     - Link: [GitHut](https://githut.info)
     - Description: Statistics and visualizations of programming languages on GitHub.
+
+12. **GitFive**
+    - Link: [GitFive](https://github.com/mxrch/GitFive)
+    - Description: Track a GitHub user: username history, name variations, emails found in commits and linked accounts.
+
+13. **OSGINT**
+    - Link: [OSGINT](https://github.com/hippiiee/osgint)
+    - Description: Collect information on a GitHub user, such as emails from commits and public keys, or find the account behind an email.
+
+14. **TruffleHog**
+    - Link: [TruffleHog](https://github.com/trufflesecurity/trufflehog)
+    - Description: Find leaked credentials in Git repositories and check whether they are still valid.
+
+15. **Gitleaks**
+    - Link: [Gitleaks](https://github.com/gitleaks/gitleaks)
+    - Description: Scan Git repositories for hardcoded secrets.
+
+16. **GitHub Code Search**
+    - Link: [GitHub Code Search](https://github.com/search?type=code)
+    - Description: GitHub's own code search with regex, path and language filters. Needs a logged-in account.
+
+17. **Star History**
+    - Link: [Star History](https://star-history.com)
+    - Description: Chart how a repository's star count changed over time, which helps spot bought stars.
 
 ## Snapchat
 
@@ -648,6 +808,14 @@ Most social media investigations start from a username, email or phone number. T
    - Description: Log a WhatsApp account's online and offline events.
    - Install: `ot install whatsapp-osint`
 
+5. **WhatsApp Chat Exporter**
+   - Link: [WhatsApp Chat Exporter](https://github.com/KnugiHK/WhatsApp-Chat-Exporter)
+   - Description: Convert WhatsApp chat databases and exports from Android or iOS into readable HTML or JSON.
+
+6. **WhatsAnalyze**
+   - Link: [WhatsAnalyze](https://whatsanalyze.com)
+   - Description: Statistics from an exported WhatsApp chat: timeline, message frequency and word cloud.
+
 ## Skype
 
 > Microsoft retired Skype in May 2025. These tools are kept for historical lookups.
@@ -716,7 +884,7 @@ Most social media investigations start from a username, email or phone number. T
     - Description: Scrape members and media from Telegram groups.
 
 13. **Telepathy**
-    - Link: [Telepathy](https://github.com/jordanwildon/Telepathy)
+    - Link: [Telepathy](https://github.com/prose-intelligence-ltd/Telepathy-Community)
     - Description: Toolkit for investigating Telegram chats and accounts.
     - Install: `ot install telepathy`
 
@@ -739,6 +907,26 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [Channel creation date checker](https://tgscope.io/tools/telegram-channel-creation-date)
     - Link: [Channel network checker](https://tgscope.io/tools/telegram-channel-network)
     - Description: Search engine and catalog of public Telegram channels by topic, language and size. Its tools estimate when a channel was created and show other channels that list the same ad contact.
+
+18. **Telegago**
+    - Link: [Telegago](https://cse.google.com/cse?cx=006368593537057042503:efxu7xprihg)
+    - Description: Google Programmable Search Engine for public Telegram channels, groups and posts.
+
+19. **Telerecon**
+    - Link: [Telerecon](https://github.com/sockysec/Telerecon)
+    - Description: Reconnaissance framework for investigating Telegram users, channels and messages.
+
+20. **Telegram Tracker**
+    - Link: [Telegram Tracker](https://github.com/estebanpdl/telegram-tracker)
+    - Description: Collect public channels through Telegram's API and turn them into datasets and network graphs.
+
+21. **Maltego Telegram**
+    - Link: [Maltego Telegram](https://github.com/vognik/maltego-telegram)
+    - Description: Entities and transforms for Telegram investigations in Maltego.
+
+22. **TOsint**
+    - Link: [TOsint](https://github.com/drego85/tosint)
+    - Description: Extract information from Telegram bots and the channels they post to. Used to investigate bots found in phishing kits and malware.
 
 ## Discord
 
@@ -774,6 +962,14 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [VaultCord Discord ID Lookup](https://vaultcord.com/tools/discord-id-lookup)
    - Description: Discord profile lookup by user ID, including avatar, profile decorations, badges and account age.
 
+9. **DiscordChatExporter**
+   - Link: [DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter)
+   - Description: Export message history from a Discord channel or DM to HTML, JSON, CSV or text.
+
+10. **DiscordLeaks**
+    - Link: [DiscordLeaks](https://discordleaks.unicornriot.ninja/discord/)
+    - Description: Unicorn Riot's searchable archive of leaked chats from far-right Discord servers.
+
 ## YouTube
 
 1. **Yark**
@@ -785,6 +981,38 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [Auto Archiver](https://github.com/bellingcat/auto-archiver)
    - Description: Bellingcat tool that archives posts and media from YouTube, X, Telegram, TikTok and more.
    - Install: `ot install auto-archiver`
+
+3. **yt-dlp**
+   - Link: [yt-dlp](https://github.com/yt-dlp/yt-dlp)
+   - Description: Download video, audio, subtitles and metadata from YouTube and thousands of other sites.
+
+4. **YouTube Metadata**
+   - Link: [YouTube Metadata](https://mattw.io/youtube-metadata/)
+   - Description: Show what the YouTube API returns for a video, channel or playlist, including the exact upload time and tags.
+
+5. **YouTube Geofind**
+   - Link: [YouTube Geofind](https://mattw.io/youtube-geofind/)
+   - Description: Find geotagged videos by location, channel or topic and see them on a map.
+
+6. **Filmot**
+   - Link: [Filmot](https://filmot.com/)
+   - Description: Search inside YouTube captions and subtitles.
+
+7. **Hadzy**
+   - Link: [Hadzy](https://www.hadzy.com/)
+   - Description: Search, sort and analyze the comments on a YouTube video.
+
+8. **youtube-comment-downloader**
+   - Link: [youtube-comment-downloader](https://github.com/egbertbouman/youtube-comment-downloader)
+   - Description: Download the comments on a YouTube video without using the API.
+
+9. **youtube-transcript-api**
+   - Link: [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api)
+   - Description: Fetch the transcript or subtitles of a YouTube video, including auto-generated ones, without an API key.
+
+10. **YouTube Video Finder**
+    - Link: [YouTube Video Finder](https://findyoutubevideo.thetechrobo.ca/)
+    - Description: Look for archived copies of a deleted or private YouTube video across several archives.
 
 ## OnlyFans
 
@@ -886,6 +1114,125 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [Exolyt](https://exolyt.com/)
    - Description: TikTok analytics and insights.
 
+5. **TikTok Timestamp**
+   - Link: [TikTok Timestamp](https://bellingcat.github.io/tiktok-timestamp/)
+   - Description: Bellingcat tool that extracts the exact upload time of a TikTok video from its link.
+
+6. **TikTok-Api**
+   - Link: [TikTok-Api](https://github.com/davidteather/TikTok-Api)
+   - Description: Unofficial Python wrapper for collecting TikTok trending, user, hashtag and video data.
+
+7. **Pyktok**
+   - Link: [Pyktok](https://github.com/dfreelon/pyktok)
+   - Description: Python module for collecting TikTok videos, metadata and comments, built for researchers.
+
+## Bluesky
+
+1. **Bluesky Search**
+   - Link: [Bluesky Search](https://bsky.app/search)
+   - Link: [Search operators guide](https://bsky.social/about/blog/05-31-2024-search)
+   - Description: Bluesky's own search, with operators such as from:, mentions:, domain:, lang:, since: and until:.
+
+2. **ClearSky**
+   - Link: [ClearSky](https://clearsky.app/)
+   - Description: See who an account has blocked, who blocks it, and the moderation lists it appears on.
+
+3. **internect.info**
+   - Link: [internect.info](https://internect.info/)
+   - Description: Find technical information about a Bluesky account from its handle or DID.
+
+4. **PDSls**
+   - Link: [PDSls](https://pdsls.dev/)
+   - Description: Browse the raw records in any account's AT Protocol repository, such as posts, likes, follows and blocks.
+
+5. **Skythread**
+   - Link: [Skythread](https://skythread.mackuba.eu/)
+   - Description: Read a whole Bluesky thread as a nested tree.
+
+6. **Firesky**
+   - Link: [Firesky](https://firesky.tv/)
+   - Description: Watch the live stream of all public Bluesky posts, with filters.
+
+7. **Bluesky Network Analyser**
+   - Link: [Bluesky Network Analyser](https://bsky-follow-finder.theo.io/)
+   - Description: Enter a handle to see the accounts most followed by the people it follows.
+
+## Mastodon and the Fediverse
+
+1. **Masto**
+   - Link: [Masto](https://github.com/C3n7ral051nt4g3ncy/Masto)
+   - Description: Find Mastodon users by username across instances and collect details about their profiles.
+
+2. **Instances.social**
+   - Link: [Instances.social](https://instances.social/)
+   - Description: Searchable list of Mastodon instances with user counts, uptime and rules.
+
+3. **Followgraph for Mastodon**
+   - Link: [Followgraph for Mastodon](https://followgraph.vercel.app/)
+   - Description: Enter a handle to list the accounts followed by the people it follows.
+
+4. **Tootfinder**
+   - Link: [Tootfinder](https://www.tootfinder.ch/)
+   - Description: Full-text search of public posts from Mastodon users who opted in.
+
+## Twitch
+
+1. **TwitchTracker**
+   - Link: [TwitchTracker](https://twitchtracker.com/)
+   - Description: Channel statistics and history: viewers, followers, streams and games.
+
+2. **SullyGnome**
+   - Link: [SullyGnome](https://sullygnome.com/)
+   - Description: Detailed Twitch channel and game statistics over selectable periods.
+
+3. **Streams Charts**
+   - Link: [Streams Charts](https://streamscharts.com/)
+   - Description: Streaming analytics across Twitch, YouTube Live, Kick and other platforms. Partly paid.
+
+4. **Chat Logs**
+   - Link: [Chat Logs](https://logs.ivr.fi/)
+   - Description: Search a user's chat messages in a channel, for channels the service logs.
+
+5. **TwitchDownloader**
+   - Link: [TwitchDownloader](https://github.com/lay295/TwitchDownloader)
+   - Description: Download Twitch VODs, clips and chat, and render chat into a video.
+
+## VK
+
+1. **VK People Search**
+   - Link: [VK People Search](https://vk.com/people)
+   - Description: VK's own people search, with filters such as location, age and education.
+
+2. **VK Community Search**
+   - Link: [VK Community Search](https://vk.com/communities)
+   - Description: VK's own search for groups and public pages.
+
+3. **VK.watch**
+   - Link: [VK.watch](https://vk.watch/)
+   - Description: Archive of VK profiles that can be searched by ID, username, location and other filters.
+
+4. **220vk**
+   - Link: [220vk](https://220vk.com/)
+   - Description: Extra lookups for VK profiles, such as hidden friends. Interface in Russian.
+
+5. **Photo-Map**
+   - Link: [Photo-Map](https://photo-map.ru/)
+   - Description: Search geotagged VK photos on a map. Interface in Russian.
+
+## Steam
+
+1. **SteamID I/O**
+   - Link: [SteamID I/O](https://steamid.io/)
+   - Description: Convert between Steam ID formats and look up the profile behind an ID or custom URL.
+
+2. **SteamDB Calculator**
+   - Link: [SteamDB Calculator](https://steamdb.info/calculator/)
+   - Description: Shows a public Steam profile's games, playtime and estimated account value.
+
+3. **SteamID Finder**
+   - Link: [SteamID Finder](https://www.steamidfinder.com/)
+   - Description: Find a Steam ID from a profile URL or name.
+
 ## Other
 
 1. **Alfred OSINT**
@@ -907,6 +1254,46 @@ Most social media investigations start from a username, email or phone number. T
 5. **wyper AI Fact-Check**
    - Link: [wyper AI Fact-Check](https://wyper.io/fact-check.html)
    - Description: AI-assisted check of an X post, claim, image or video that lists the sources it used and shows where its two models disagree. Web app and browser extension with a free tier.
+
+6. **Open Measures**
+   - Link: [Open Measures](https://public.openmeasures.io/)
+   - Description: Search and chart keyword activity across fringe and alternative platforms such as Telegram, 4chan, Gab, Truth Social and Bluesky. Free public tool with a paid tier.
+
+7. **ShareTrace**
+   - Link: [ShareTrace](https://share.whopostedwhat.com/)
+   - Description: Paste a share link from TikTok, Pinterest and other apps to see the account that generated it.
+
+8. **4CAT**
+   - Link: [4CAT](https://github.com/digitalmethodsinitiative/4cat)
+   - Description: Capture and analysis toolkit from the Digital Methods Initiative for collecting and analyzing data from social platforms.
+
+9. **Zeeschuimer**
+   - Link: [Zeeschuimer](https://github.com/digitalmethodsinitiative/zeeschuimer)
+   - Description: Browser extension that captures the posts you scroll past on platforms such as TikTok, Instagram, X and LinkedIn, for analysis in 4CAT.
+
+10. **minet**
+    - Link: [minet](https://github.com/medialab/minet)
+    - Description: Command-line tool and Python library for collecting data from YouTube, X, Telegram, Instagram, TikTok and more.
+
+11. **gallery-dl**
+    - Link: [gallery-dl](https://github.com/mikf/gallery-dl)
+    - Description: Download image galleries and collections from a long list of sites, including most social platforms.
+
+12. **Social Blade**
+    - Link: [Social Blade](https://socialblade.com/)
+    - Description: Follower and view statistics over time for YouTube, Twitch, Instagram, X and other platforms.
+
+13. **InVID-WeVerify**
+    - Link: [InVID-WeVerify](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/)
+    - Description: Browser plugin for verifying videos and images from social media: keyframes, reverse image search, metadata and more.
+
+14. **Gephi**
+    - Link: [Gephi](https://gephi.org)
+    - Description: Open-source network analysis and visualization, widely used to map follower and interaction graphs.
+
+15. **Apify Store**
+    - Link: [Apify Store](https://apify.com/store)
+    - Description: Marketplace of ready-made scrapers for most social platforms. Pay per use, with a free tier.
 
 ## Further reading and resources
 
