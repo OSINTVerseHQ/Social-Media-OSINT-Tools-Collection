@@ -247,6 +247,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [insto](https://github.com/subzeroid/insto)
     - Description: Interactive Instagram OSINT CLI with a scriptable one-shot mode, snapshot and diff watching, and Maltego CSV export. Uses the HikerAPI service by default, so no Instagram login is needed, with an optional aiograpi backend for data behind the login wall.
 
+19. **ig-harvester**
+    - Link: [ig-harvester](https://github.com/anurag-panda-dev/ig-harvester)
+    - Description: Open-source Playwright collector that saves posts, comment threads, followers and following through your own logged-in Chrome, with JSON, CSV and SQLite export and a local analysis dashboard.
+
 ## LinkedIn
 
 1. **RecruitEm**
