@@ -243,6 +243,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [InstaNavigation](https://instanavigation.com/)
     - Description: Anonymous Instagram story viewing.
 
+18. **insto**
+    - Link: [insto](https://github.com/subzeroid/insto)
+    - Description: Interactive Instagram OSINT CLI with a scriptable one-shot mode, snapshot and diff watching, and Maltego CSV export. Uses the HikerAPI service by default, so no Instagram login is needed, with an optional aiograpi backend for data behind the login wall.
+
 ## LinkedIn
 
 1. **RecruitEm**
