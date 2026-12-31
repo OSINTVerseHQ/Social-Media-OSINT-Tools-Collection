@@ -923,6 +923,10 @@ Most social media investigations start from a username, email or phone number. T
    - Link: [GraphIn](https://osintverse.com/graphin)
    - Description: Browser-based link analysis. Map how accounts, emails, phone numbers and domains connect, and share the case map read-only.
 
+4. **Jev Social**
+   - Link: [Jev Social](https://github.com/socai-io/jev-social)
+   - Description: Open-source research agent that searches Instagram, TikTok and LinkedIn in your local browser session and writes reports that cite the captured posts.
+
 ## Further reading and resources
 
 - [Awesome OSINT](https://github.com/jivoi/awesome-osint) – a broader curated list covering every OSINT discipline.
