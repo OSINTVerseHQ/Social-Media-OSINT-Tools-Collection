@@ -1098,7 +1098,7 @@ Most social media investigations start from a username, email or phone number. T
 
 21. **Onlyhunny**
     - Link: [Onlyhunny](https://onlyhunny.com/)
-    - Description: Search public OnlyFans creator profiles by name, category or location (18+).
+    - Description: Search public OnlyFans creator profiles by name, category or location (18+). Free, no account needed.
 
 ## TikTok
 
