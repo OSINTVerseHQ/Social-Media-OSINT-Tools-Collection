@@ -1014,6 +1014,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [YouTube Video Finder](https://findyoutubevideo.thetechrobo.ca/)
     - Description: Look for archived copies of a deleted or private YouTube video across several archives.
 
+11. **Forge Data YouTube Comments Scraper**
+    - Link: [Forge Data YouTube Comments Scraper](https://apify.com/forge-data/youtube-comments-scraper)
+    - Description: Export public YouTube comments and replies from videos, Shorts, playlists, channels or search results to CSV, Excel or JSON, filtered by keyword or date, with repeat runs returning only new comments; paid per exported comment on Apify, with an Apify account required.
+
 ## OnlyFans
 
 1. **OnlyFans Finder**
