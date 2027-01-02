@@ -504,6 +504,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [The Twitter Stream Grab](https://archive.org/details/twitterstream)
     - Description: Internet Archive collection of monthly JSON grabs from the public Twitter sample stream, starting in 2011.
 
+28. **Xanguard**
+    - Link: [Xanguard](https://xanguard.tech)
+    - Description: Managed real-time X monitoring WebSocket/REST API and Telegram alerts for posts, deleted tweets, profile history, follow diffs, and image OCR. Free tier for 1 handle; paid API plans.
+
 ## Pinterest
 
 1. **DownAlbum**
