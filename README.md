@@ -167,6 +167,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [NAMINT](https://seintpl.github.io/NAMINT/)
     - Description: Enter a first, middle and last name to get likely username and email patterns with ready-made search links.
 
+24. **Have I Been Ransomed?**
+    - Link: [Have I Been Ransomed?](https://haveibeenransom.com/)
+    - Description: Check whether an email, username or phone number appears in ransomware leaks, data breaches or stealer logs. Searching from the home page is free; full records and the API need a paid plan.
+
 ## Facebook
 
 1. **Facebook Recover Lookup**
